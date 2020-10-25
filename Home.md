@@ -15,7 +15,7 @@ The worlds config is in the src/game/MapManager class. In the future, I will mov
 Each sabotage has its own settings
 
 ***
-*locTo* - location where the player will be teleported, ATTENTION!!! Location of sabotage / mission exit button == locTo.
+*locTo* - location where the player will be teleported, ATTENTION!!! Location of sabotage / task exit button == locTo.
 ***
 
 ### Reactor
@@ -40,3 +40,11 @@ Sabotage the doors.
 ##### Line 147 `locTo.addAll(Arrays.asList(*locDoor1Pos1*, *locDoor2Pos1*, ...));`
 ##### Line 148 `...new Door(*idDoor*, locFrom, locTo)...` - it's an id, not a name! You cannot set your own id, use the ones indicated in the code
 The door configuration does not differ from each other
+
+## Manholes
+Manholes, they are the easiest to set up
+##### Line 194 `... new Manhole(*locUpManhole*, *locDownManhole*)...`
+and so many manholes...
+
+## Tasks
+This is where you set up one-step tasks
